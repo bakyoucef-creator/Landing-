@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rapport Page de Destination — YouzinElegancia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="landing-report.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- 1. HEADER                                           -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <header class="report-header" id="reportHeader">
+    <div class="header-inner">
+      <div class="header-brand">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M3 3v18h18"/><path d="m7 16 4-4 4 4 4-4"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">YouzinElegancia</span>
+          <span class="brand-sub">Intelligence Analytics</span>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <div class="meta-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          <span>shop.youzin.dz/promo-ete</span>
+        </div>
+        <div class="meta-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/>
+          </svg>
+          <span>1 – 28 Juin 2025</span>
+        </div>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Page Active
+        </div>
+      </div>
+    </div>
+
+    <div class="header-title-block">
+      <div class="header-title-inner">
+        <h1 class="report-title">Rapport Page de Destination</h1>
+        <p class="report-subtitle">Analyse détaillée des performances · 28 jours · Données temps réel simulées</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn-secondary" onclick="window.print()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect width="12" height="8" x="6" y="14"/>
+          </svg>
+          Exporter
+        </button>
+        <button class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+          </svg>
+          Actualiser
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="report-main">
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 2. KPI OVERVIEW                                     -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in" id="kpiSection">
+      <div class="section-label">Vue d'ensemble</div>
+      <div class="kpi-grid">
+
+        <div class="kpi-card" data-trend="up">
+          <div class="kpi-icon kpi-icon--blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Visiteurs</span>
+            <span class="kpi-value" data-target="12847">0</span>
+            <span class="kpi-trend trend--up">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+              +18.4%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkVisiteurs"></canvas></div>
+        </div>
+
+        <div class="kpi-card" data-trend="up">
+          <div class="kpi-icon kpi-icon--purple">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Sessions</span>
+            <span class="kpi-value" data-target="15203">0</span>
+            <span class="kpi-trend trend--up">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+              +12.7%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkSessions"></canvas></div>
+        </div>
+
+        <div class="kpi-card" data-trend="down">
+          <div class="kpi-icon kpi-icon--orange">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Bounce Rate</span>
+            <span class="kpi-value" data-target="34" data-suffix="%">0%</span>
+            <span class="kpi-trend trend--down">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              -5.2%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkBounce"></canvas></div>
+        </div>
+
+        <div class="kpi-card" data-trend="up">
+          <div class="kpi-icon kpi-icon--green">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Temps Moyen</span>
+            <span class="kpi-value" data-target="2" data-suffix="m 34s">0</span>
+            <span class="kpi-trend trend--up">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+              +9.1%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkTemps"></canvas></div>
+        </div>
+
+        <div class="kpi-card" data-trend="up">
+          <div class="kpi-icon kpi-icon--blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Scroll Moyen</span>
+            <span class="kpi-value" data-target="68" data-suffix="%">0%</span>
+            <span class="kpi-trend trend--up">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+              +3.8%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkScroll"></canvas></div>
+        </div>
+
+        <div class="kpi-card" data-trend="up">
+          <div class="kpi-icon kpi-icon--purple">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div class="kpi-body">
+            <span class="kpi-label">Engagement</span>
+            <span class="kpi-value" data-target="78" data-suffix="/100">0</span>
+            <span class="kpi-trend trend--up">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+              +6.3%
+            </span>
+          </div>
+          <div class="kpi-sparkline"><canvas id="sparkEngagement"></canvas></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 3 & 4. TRAFFIC + ENGAGEMENT ANALYTICS              -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Sources de Trafic</h3>
+              <p class="card-desc">Origine des visiteurs · 28 jours</p>
+            </div>
+            <div class="card-badge">Bar Chart</div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="trafficChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Engagement Analytics</h3>
+              <p class="card-desc">Interactions par type · tendance</p>
+            </div>
+            <div class="card-badge">Line Chart</div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="engagementChart"></canvas>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 5. SCROLL DEPTH                                     -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="section-label">Profondeur de Défilement</div>
+      <div class="scroll-card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Analyse Scroll Depth</h3>
+            <p class="card-desc">Pourcentage de visiteurs atteignant chaque seuil</p>
+          </div>
+        </div>
+        <div class="scroll-bars">
+          <div class="scroll-row">
+            <span class="scroll-label">25%</span>
+            <div class="scroll-track"><div class="scroll-fill scroll-fill--25" data-w="91"></div></div>
+            <span class="scroll-pct">91%</span>
+            <span class="scroll-count">11 690 visiteurs</span>
+          </div>
+          <div class="scroll-row">
+            <span class="scroll-label">50%</span>
+            <div class="scroll-track"><div class="scroll-fill scroll-fill--50" data-w="72"></div></div>
+            <span class="scroll-pct">72%</span>
+            <span class="scroll-count">9 250 visiteurs</span>
+          </div>
+          <div class="scroll-row">
+            <span class="scroll-label">75%</span>
+            <div class="scroll-track"><div class="scroll-fill scroll-fill--75" data-w="48"></div></div>
+            <span class="scroll-pct">48%</span>
+            <span class="scroll-count">6 166 visiteurs</span>
+          </div>
+          <div class="scroll-row">
+            <span class="scroll-label">100%</span>
+            <div class="scroll-track"><div class="scroll-fill scroll-fill--100" data-w="29"></div></div>
+            <span class="scroll-pct">29%</span>
+            <span class="scroll-count">3 726 visiteurs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 6 & 7. SECTION PERFORMANCE + FUNNEL ANALYSIS       -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Performance par Section</h3>
+              <p class="card-desc">Temps · scroll · clics par bloc</p>
+            </div>
+          </div>
+          <div class="chart-wrap chart-wrap--tall">
+            <canvas id="sectionChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Entonnoir de Conversion</h3>
+              <p class="card-desc">Étapes clés du parcours visiteur</p>
+            </div>
+          </div>
+          <div class="funnel-wrap">
+            <div class="funnel-step" style="--w:100%;--c:#4169E1">
+              <div class="funnel-bar"><div class="funnel-inner"></div></div>
+              <div class="funnel-info">
+                <span class="funnel-name">Vue Page</span>
+                <span class="funnel-val">12 847</span>
+                <span class="funnel-pct">100%</span>
+              </div>
+            </div>
+            <div class="funnel-step" style="--w:72%;--c:#5a7de8">
+              <div class="funnel-bar"><div class="funnel-inner"></div></div>
+              <div class="funnel-info">
+                <span class="funnel-name">Scroll 50%</span>
+                <span class="funnel-val">9 250</span>
+                <span class="funnel-pct">72%</span>
+              </div>
+            </div>
+            <div class="funnel-step" style="--w:48%;--c:#800080">
+              <div class="funnel-bar"><div class="funnel-inner"></div></div>
+              <div class="funnel-info">
+                <span class="funnel-name">Scroll 75%</span>
+                <span class="funnel-val">6 166</span>
+                <span class="funnel-pct">48%</span>
+              </div>
+            </div>
+            <div class="funnel-step" style="--w:31%;--c:#9b30a0">
+              <div class="funnel-bar"><div class="funnel-inner"></div></div>
+              <div class="funnel-info">
+                <span class="funnel-name">Clic CTA</span>
+                <span class="funnel-val">3 982</span>
+                <span class="funnel-pct">31%</span>
+              </div>
+            </div>
+            <div class="funnel-step" style="--w:18%;--c:#b55eb8">
+              <div class="funnel-bar"><div class="funnel-inner"></div></div>
+              <div class="funnel-info">
+                <span class="funnel-name">Formulaire Ouvert</span>
+                <span class="funnel-val">2 312</span>
+                <span class="funnel-pct">18%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 8, 9, 15. DEVICE + BROWSER + NEW vs RETURNING      -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="three-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Appareils</h3>
+              <p class="card-desc">Répartition par device</p>
+            </div>
+          </div>
+          <div class="chart-wrap chart-wrap--pie">
+            <canvas id="deviceChart"></canvas>
+          </div>
+          <div class="legend-list" id="deviceLegend"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Navigateurs</h3>
+              <p class="card-desc">Parts de marché</p>
+            </div>
+          </div>
+          <div class="chart-wrap chart-wrap--pie">
+            <canvas id="browserChart"></canvas>
+          </div>
+          <div class="legend-list" id="browserLegend"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Nouveaux vs Récurrents</h3>
+              <p class="card-desc">Fidélisation visiteurs</p>
+            </div>
+          </div>
+          <div class="new-ret-wrap">
+            <div class="new-ret-card new-ret-card--new">
+              <div class="nr-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+              </div>
+              <span class="nr-label">Nouveaux</span>
+              <span class="nr-value">9 635</span>
+              <span class="nr-pct">75%</span>
+              <div class="nr-bar"><div class="nr-fill" style="width:75%;background:var(--primary)"></div></div>
+            </div>
+            <div class="new-ret-card new-ret-card--ret">
+              <div class="nr-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="nr-label">Récurrents</span>
+              <span class="nr-value">3 212</span>
+              <span class="nr-pct">25%</span>
+              <div class="nr-bar"><div class="nr-fill" style="width:25%;background:var(--secondary)"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 10. GEO ANALYTICS                                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="section-label">Géographie</div>
+      <div class="geo-card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Analyse Géographique</h3>
+            <p class="card-desc">Pays et villes principaux</p>
+          </div>
+        </div>
+        <div class="geo-body">
+          <div class="geo-table-wrap">
+            <table class="geo-table">
+              <thead>
+                <tr><th>Pays / Ville</th><th>Visiteurs</th><th>%</th><th></th></tr>
+              </thead>
+              <tbody id="geoTableBody"></tbody>
+            </table>
+          </div>
+          <div class="chart-wrap chart-wrap--geo">
+            <canvas id="geoChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 11 & 12. TIME + HOURLY ANALYTICS                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Performance Temporelle</h3>
+              <p class="card-desc">Évolution sur 4 semaines</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="timeChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Analyse Horaire</h3>
+              <p class="card-desc">Trafic par heure de la journée</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="hourlyChart"></canvas>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 13 & 14. SESSION + EXIT ANALYSIS                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Analyse des Sessions</h3>
+              <p class="card-desc">Durée min · moy · max</p>
+            </div>
+          </div>
+          <div class="session-stats">
+            <div class="sess-stat">
+              <span class="sess-label">Minimum</span>
+              <span class="sess-val">0m 12s</span>
+              <div class="sess-bar"><div class="sess-fill" style="width:5%;background:#ef4444"></div></div>
+            </div>
+            <div class="sess-stat">
+              <span class="sess-label">Moyenne</span>
+              <span class="sess-val">2m 34s</span>
+              <div class="sess-bar"><div class="sess-fill" style="width:51%;background:#4169E1"></div></div>
+            </div>
+            <div class="sess-stat">
+              <span class="sess-label">Maximum</span>
+              <span class="sess-val">8m 47s</span>
+              <div class="sess-bar"><div class="sess-fill" style="width:100%;background:#800080"></div></div>
+            </div>
+          </div>
+          <div class="chart-wrap" style="margin-top:12px">
+            <canvas id="sessionChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Analyse de Sortie</h3>
+              <p class="card-desc">Sections générant le plus de sorties</p>
+            </div>
+          </div>
+          <div class="chart-wrap chart-wrap--tall">
+            <canvas id="exitChart"></canvas>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 16. PAGE PERFORMANCE                                -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="section-label">Performance Technique</div>
+      <div class="perf-grid">
+        <div class="perf-card">
+          <div class="perf-icon perf-icon--blue">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div class="perf-body">
+            <span class="perf-label">Temps de Chargement</span>
+            <span class="perf-value">1.42<small>s</small></span>
+            <span class="perf-status perf-status--good">Excellent</span>
+          </div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-icon perf-icon--purple">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          </div>
+          <div class="perf-body">
+            <span class="perf-label">Première Interaction</span>
+            <span class="perf-value">0.87<small>s</small></span>
+            <span class="perf-status perf-status--good">Excellent</span>
+          </div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-icon perf-icon--orange">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="perf-body">
+            <span class="perf-label">Taille Page</span>
+            <span class="perf-value">2.8<small>MB</small></span>
+            <span class="perf-status perf-status--warn">Moyen</span>
+          </div>
+        </div>
+        <div class="perf-card">
+          <div class="perf-icon perf-icon--green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="perf-body">
+            <span class="perf-label">Score Core Web</span>
+            <span class="perf-value">92<small>/100</small></span>
+            <span class="perf-status perf-status--good">Excellent</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 17 & 18. ATTENTION + TOP ELEMENTS                  -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Analyse d'Attention</h3>
+              <p class="card-desc">Temps passé par section (secondes)</p>
+            </div>
+          </div>
+          <div class="chart-wrap chart-wrap--tall">
+            <canvas id="attentionChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Éléments Populaires</h3>
+              <p class="card-desc">Top interactions par élément</p>
+            </div>
+          </div>
+          <div class="top-elements-list" id="topElementsList"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 19. EVENTS TRACKING                                 -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="section-label">Événements</div>
+      <div class="events-card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Suivi des Événements</h3>
+            <p class="card-desc">Toutes les interactions tracées · 28 jours</p>
+          </div>
+          <div class="events-total"><span id="totalEvents">0</span> événements</div>
+        </div>
+        <div class="table-wrap">
+          <table class="events-table">
+            <thead>
+              <tr>
+                <th>Événement</th>
+                <th>Élément</th>
+                <th>Déclenchements</th>
+                <th>% Visiteurs</th>
+                <th>Tendance</th>
+              </tr>
+            </thead>
+            <tbody id="eventsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 20 & 21. ENGAGEMENT SCORE + QUALITY SCORE          -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="report-section fade-in">
+      <div class="two-col-grid">
+
+        <div class="chart-card score-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Score d'Engagement</h3>
+              <p class="card-desc">Indice global d'interaction visiteurs</p>
+            </div>
+          </div>
+          <div class="gauge-wrap">
+            <canvas id="engagementGauge"></canvas>
+            <div class="gauge-center">
+              <span class="gauge-value" id="gaugeEngVal">78</span>
+              <span class="gauge-label">/ 100</span>
+            </div>
+          </div>
+          <div class="score-breakdown">
+            <div class="score-row"><span>Clics CTA</span><div class="score-mini-bar"><div style="width:82%;background:var(--primary)"></div></div><span>82</span></div>
+            <div class="score-row"><span>Scroll depth</span><div class="score-mini-bar"><div style="width:68%;background:var(--primary)"></div></div><span>68</span></div>
+            <div class="score-row"><span>Interactions</span><div class="score-mini-bar"><div style="width:79%;background:var(--primary)"></div></div><span>79</span></div>
+            <div class="score-row"><span>Temps page</span><div class="score-mini-bar"><div style="width:74%;background:var(--primary)"></div></div><span>74</span></div>
+          </div>
+        </div>
+
+        <div class="chart-card score-card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Score Qualité Page</h3>
+              <p class="card-desc">Évaluation globale basée sur 4 critères</p>
+            </div>
+          </div>
+          <div class="gauge-wrap">
+            <canvas id="qualityGauge"></canvas>
+            <div class="gauge-center">
+              <span class="gauge-value" id="gaugeQualVal">84</span>
+              <span class="gauge-label">/ 100</span>
+            </div>
+          </div>
+          <div class="score-breakdown">
+            <div class="score-row"><span>Bounce Rate</span><div class="score-mini-bar"><div style="width:88%;background:var(--secondary)"></div></div><span>88</span></div>
+            <div class="score-row"><span>Scroll moyen</span><div class="score-mini-bar"><div style="width:80%;background:var(--secondary)"></div></div><span>80</span></div>
+            <div class="score-row"><span>Temps session</span><div class="score-mini-bar"><div style="width:85%;background:var(--secondary)"></div></div><span>85</span></div>
+            <div class="score-row"><span>Engagement</span><div class="score-mini-bar"><div style="width:78%;background:var(--secondary)"></div></div><span>78</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="report-footer">
+    <div class="footer-inner">
+      <span>YouzinElegancia Intelligence · Rapport généré le 29 juin 2025</span>
+      <span>Données simulées · Backend non connecté</span>
+    </div>
+  </footer>
+
+  <script src="landing-report.js"></script>
+</body>
+</html>
